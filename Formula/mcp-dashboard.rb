@@ -7,24 +7,24 @@ class McpDashboard < Formula
   on_macos do
     on_intel do
       url "https://github.com/nickslamecode/mcp-dashboard/releases/download/v#{version}/mcp-dashboard-x86_64-macos.tar.gz"
-      sha256 "PLACEHOLDER_SHA256_X86_64_MACOS"
+      sha256 "0654890393acbee00520fbed598bac264383611ff970b26f711246a5bc187a3b"
     end
 
     on_arm do
       url "https://github.com/nickslamecode/mcp-dashboard/releases/download/v#{version}/mcp-dashboard-aarch64-macos.tar.gz"
-      sha256 "PLACEHOLDER_SHA256_AARCH64_MACOS"
+      sha256 "aa476d21ea5dffab7a5c4b3f204523c995b3193aa5f4883cf3599e0a19297fd2"
     end
   end
 
   on_linux do
     on_intel do
       url "https://github.com/nickslamecode/mcp-dashboard/releases/download/v#{version}/mcp-dashboard-x86_64-linux.tar.gz"
-      sha256 "PLACEHOLDER_SHA256_X86_64_LINUX"
+      sha256 "5716f9df0d5a387dc1e56ff962256858059e8b06b748528f3bf4b2266a45b4cb"
     end
 
     on_arm do
       url "https://github.com/nickslamecode/mcp-dashboard/releases/download/v#{version}/mcp-dashboard-aarch64-linux.tar.gz"
-      sha256 "PLACEHOLDER_SHA256_AARCH64_LINUX"
+      sha256 "548508f2990646ac355983da62d70bc7fea76a41e9bf7076e13a403e31a9e266"
     end
   end
 
