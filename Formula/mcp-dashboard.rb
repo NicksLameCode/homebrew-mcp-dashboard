@@ -1,7 +1,7 @@
 class McpDashboard < Formula
-  desc "TUI dashboard for monitoring MCP (Model Context Protocol) servers"
+  desc "TUI dashboard for managing and monitoring MCP (Model Context Protocol) servers"
   homepage "https://github.com/nickslamecode/mcp-dashboard"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
